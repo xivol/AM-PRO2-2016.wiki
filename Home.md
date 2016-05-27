@@ -3,28 +3,36 @@ Welcome to the AM-PRO2-2016 wiki!
 * BinTree
 * Random Tree
 * BST; RBT
+
 ####Classes
-* Operator overloding
+* Operator overload
 * Copy Move Constructors
 * Destructors
 * Inheritance
 * Polymorphism
 
 #### Containers
-* DinArray Class
+* Dinamic Array Class
 * List Class
 * Iterators
-* STL Algorithm
-* Functors
-* STL Containers
+* STL Algorithm Intro
+* Basic Functors 
 
+####Templates
+* STL Containers
 * Hash Table
 * BST Class
-* Bin Tree iterator
+* Bin Tree Iterator
 
-#### Abstract Data types
+####Abstract Data types
 * Abstract Stack
-* Abstract Queue; Dequque
+* Abstract Queue; Dequeue
+* Set
 * Priority Queue
 * Map
-* Set
+
+####STL++14
+* Auto
+* Smart pointers
+* Algorithm
+* Functors and binders
