@@ -1,9 +1,9 @@
 Welcome to the AM-PRO2-2016 wiki!
-
-* BinTrees
+####Trees
+* BinTree
+* Random Tree
 * BST; RBT
-
-* Classes
+####Classes
 * Operator overloding
 * Copy Move Constructors
 * Destructors
@@ -28,5 +28,3 @@ Welcome to the AM-PRO2-2016 wiki!
 * Priority Queue
 * Map
 * Set
-
-### STL Containers
