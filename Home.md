@@ -36,3 +36,4 @@ Welcome to the AM-PRO2-2016 wiki!
 * Smart pointers
 * Algorithm
 * Functors and binders
+* Lambda
