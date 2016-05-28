@@ -1,15 +1,15 @@
 Welcome to the AM-PRO2-2016 wiki!
 ####Trees
-* BinTree
-* Random Tree
+* Binary Tree
+* General Tree
 * BST; RBT
 
 ####Classes
 * Operator overload
-* Copy Move Constructors
-* Destructors
 * Inheritance
 * Polymorphism
+* Copy Move Constructors
+* Destructors
 
 #### Containers
 * Dinamic Array Class
