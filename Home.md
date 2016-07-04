@@ -1,4 +1,8 @@
 Welcome to the AM-PRO2-2016 wiki!
+###Repetition Creates Mastery
+* Files + Structures (enrollment)
+* Double Linked Lists
+
 ####Trees
 * Binary Tree
 * General Tree
